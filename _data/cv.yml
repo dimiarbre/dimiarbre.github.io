@@ -1,11 +1,11 @@
 cv:
   name: Dimitri Lerévérend
-  label: Ph.D. Student in Privacy-Preserving Decentralized Learning
+  label: Ph.D. in Privacy-Preserving Decentralized Learning
   email: dimitri.lereverend@inria.fr
   location: Rennes, France
   image: "assets/img/my_photo.png"
   summary: >
-    I am a Ph.D. student in privacy-preserving decentralized learning at INRIA Rennes.
+    I hold a Ph.D. in privacy-preserving decentralized learning from INRIA Rennes (defended November 10, 2026).
     My research focuses on differential privacy (DP) for decentralized learning, with a particular
     emphasis on noise correlation. I work on both theory and practice to design approaches
     that are scalable, tractable, and supported by strong DP guarantees.
@@ -31,10 +31,11 @@ cv:
         location: Rennes, France
         studyType: Ph.D. in Computer Science
         start_date: 2023
-        end_date: present
+        end_date: 2026
         highlights:
           - "Advisors: Davide Frey, Romaric Gaudel, François Taïani"
           - "Exploring differential privacy (DP) in decentralized learning via noise correlation, from theoretical foundations to practical methods."
+          - "Defended on November 10, 2026."
 
       - institution: ENS Rennes
         location: Rennes, France
@@ -60,10 +61,10 @@ cv:
 
     Experience:
       - company: INRIA Rennes
-        position: Ph.D. Student
+        position: Ph.D. Researcher
         location: Rennes, France
         start_date: 2023
-        end_date: present
+        end_date: 2026
         summary: "Supervisors: Davide Frey, Romaric Gaudel, François Taïani"
         highlights:
           - "Conducting research on differential privacy for decentralized learning and collaborating with researchers across multiple institutions."
