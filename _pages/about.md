@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: "<a href='https://team.inria.fr/wide/'>Inria Rennes</a>. Mail me at: [firstname].[lastname]@inria.fr"
+subtitle: "<a href='https://team.inria.fr/wide/'>Inria Rennes</a>. Mail me at: [firstname].[lastname]@gmail.com"
 
 profile:
   align: right
